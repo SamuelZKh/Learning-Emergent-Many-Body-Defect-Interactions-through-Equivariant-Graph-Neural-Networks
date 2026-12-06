@@ -1,0 +1,22 @@
+# Stage 1-2 (zeta ladders by continuation); see plan
+ladder --dx 0.1 --N 640 --d_cells 10 --clocal0 5 --T_max 1000 --diag_every 2 --protocol drained --zetas 0,1,2,3,5,10,20,30,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 256 --d_cells 10 --clocal0 5 --T_max 3000 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.1 --N 640 --d_cells 5 --clocal0 5 --T_max 1000 --diag_every 2 --protocol drained --zetas 0,1,2,3,5,10,20,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 256 --d_cells 15 --clocal0 5 --T_max 3000 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 256 --d_cells 10 --clocal0 8 --T_max 3000 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.25 --N 256 --d_cells 10 --clocal0 5 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.25 --N 256 --d_cells 5 --clocal0 5 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.25 --N 256 --d_cells 15 --clocal0 5 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 5 --clocal0 5 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 7 --clocal0 5 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 10 --clocal0 5 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 15 --clocal0 5 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 20 --clocal0 5 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 10 --clocal0 2 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 10 --clocal0 12 --protocol drained --zetas 0,1,2,3,5,7,10,15,20,30,40,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 10 --clocal0 5 --pin_mode full --protocol drained --zetas 0,1,2,3,5,7,10,20,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 10 --clocal0 5 --rpin 1.0 --protocol drained --zetas 0,1,2,3,5,7,10,20,50 --out_root scratch/pinned_pair/runs
+ladder --dx 0.5 --N 128 --d_cells 10 --clocal0 5 --dt 5e-4 --protocol drained --zetas 0,1,2,3,5,7,10,20,30,50 --out_root scratch/pinned_pair/runs
+run --dx 0.5 --N 128 --d_cells 10 --protocol drained --clocal0 5 --zeta 0 --Ta 0.01 --T_max 1000 --init_from scratch/pinned_pair/explore/dx0.5_N128_z0_d10_drained5_rp0.5_phase_Ta0_dt0.001 --out_root scratch/pinned_pair/runs
+run --dx 0.5 --N 128 --d_cells 10 --protocol drained --clocal0 5 --zeta 10 --Ta 0.01 --T_max 1000 --init_from scratch/pinned_pair/explore/dx0.5_N128_z10_d10_drained5_rp0.5_phase_Ta0_dt0.001_cont --out_root scratch/pinned_pair/runs
+run --dx 0.5 --N 128 --d_cells 10 --protocol drained --clocal0 5 --zeta 50 --Ta 0.01 --T_max 1000 --init_from scratch/pinned_pair/explore/dx0.5_N128_z50_d10_drained5_rp0.5_phase_Ta0_dt0.001_cont --out_root scratch/pinned_pair/runs

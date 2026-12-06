@@ -1,0 +1,30 @@
+{
+ "source": "results/manybody_physics/contractility/tb_table/exponents.json",
+ "r0_cells": 4.0,
+ "channels": {
+  "in<-sad": {
+   "fit_exp": -0.4818236773630701,
+   "fit_exp_se": 0.0628998191438987,
+   "tb_exp": -0.5234278961033558,
+   "tb_exp_sd": 0.19624081880618033
+  },
+  "sad<-in": {
+   "fit_exp": 0.5016071704617315,
+   "fit_exp_se": 0.7284251178303373,
+   "tb_exp": NaN,
+   "tb_exp_sd": NaN
+  },
+  "out<-sad": {
+   "fit_exp": -1.4905423187071196,
+   "fit_exp_se": 0.12675806039443688,
+   "tb_exp": -1.8719363946956529,
+   "tb_exp_sd": 0.14046618849029008
+  },
+  "sad<-out": {
+   "fit_exp": -1.015644497561524,
+   "fit_exp_se": 0.03847853327207239,
+   "tb_exp": -1.0255094027630602,
+   "tb_exp_sd": 0.03915016542304913
+  }
+ }
+}

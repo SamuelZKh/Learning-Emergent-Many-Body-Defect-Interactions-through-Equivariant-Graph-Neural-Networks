@@ -1,0 +1,14 @@
+# Python 3.12. These are the versions of the conda environment of the paper runs.
+# Install JAX for your CUDA version (https://docs.jax.dev/en/latest/installation.html);
+# the runs used jax[cuda12] on NVIDIA RTX 3080 GPUs.
+jax==0.10.0
+jaxlib==0.10.0
+dm-haiku==0.0.16
+optax==0.2.8
+numpy==2.4.4
+scipy==1.17.1
+pandas==3.0.3
+matplotlib==3.10.9
+tqdm==4.67.3
+# Optional: only scripts/manybody_physics/environment.py (one function) uses it.
+# scikit-learn

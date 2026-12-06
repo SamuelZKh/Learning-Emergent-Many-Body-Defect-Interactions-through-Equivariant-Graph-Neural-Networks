@@ -1,0 +1,5 @@
+# verdict-deciding copy-mean laws, noise ON (rule §7)
+coarsen --arm c --noise on
+coarsen --arm b0 --noise on
+coarsen --arm bt --noise on
+coarsen --arm brho --noise on
